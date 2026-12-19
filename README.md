@@ -40,12 +40,13 @@ commands, its mapping table looks different from the LPEX ones — see
 - [`line-commands.md`](line-commands.md) — all 28 ISPF Edit line commands,
   with LPEX equivalents where confirmed
 - [`hlasm-editor.md`](hlasm-editor.md) — the same ISPF commands mapped to
-  IDz's Eclipse-native HLASM Editor instead of LPEX
+  IDz's HLASM Editor instead of LPEX, and the editor's other features,
+  both IBM's own and those inherited from Eclipse
 - `ISPF-IDz-mapping.bib` — bibliography for the reference manuals used
 
 ## Sources
 
-Links verified 2026-09-04.
+Links verified 2026-09-04; those for the HLASM Editor, 2026-12-18.
 
 | Key | Document |
 |-----|----------|
@@ -56,6 +57,10 @@ Links verified 2026-09-04.
 | `LPEXISPFProfile` | [ISPF base profile](https://www.ibm.com/docs/en/developer-for-zos/latest?topic=profiles-ispf-base-profile) |
 | `HLASMEditor` | [IDz HLASM Editor](https://www.ibm.com/docs/en/developer-for-zos/latest?topic=files-hlasm-editor) |
 | `EclipseKeys` | [Eclipse Platform: List of Key Bindings](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/reference/ref-keybindings.htm) |
+| `IDzEditorFeatures` | [Features of language editors](https://www.ibm.com/docs/en/SSTRMM_18.0.0/com.ibm.etools.rdz.language.editors.doc/topics/r_editor_features.html) |
+| `EclipseTextEditor` | [Eclipse Platform UI: text editor command definitions](https://github.com/eclipse-platform/eclipse.platform.ui/blob/master/bundles/org.eclipse.ui.workbench.texteditor/plugin.xml) |
+| `EclipseTextPrefs` | [Eclipse Platform: Text Editors preferences](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/reference/ref-texteditorprefs.htm) |
+| `EclipseHistory` | [Eclipse Platform: Local History](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/reference/ref-6a.htm) |
 | `SC19362170` | [z/OS 3.2 ISPF Edit and Edit Macros (PDF, SC19-3621-70)](https://www.ibm.com/docs/en/SSLTBW_3.2.0/pdf/f54em00_v3r2.pdf) — primary and line command summaries at topics `commands-edit-primary-command-summary` and `commands-line-command-summary` |
 
 ## Status
