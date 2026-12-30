@@ -72,3 +72,5 @@ whether to chase down primary sources for the ISPF commands current LPEX
 or HLASM Editor documentation doesn't mention (may simply be
 unsupported, may just be undocumented on that one page — see the Notes
 column in each table).
+
+[MANUALS.md](MANUALS.md) lists the reference manuals this project is read against, each with its local path and a URL to fetch it from.
